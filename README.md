@@ -18,7 +18,7 @@ This project provides a user interface to view the Reflectivity plots for variou
 2. Create a folder named "epsilon 1.1".
 
 3. Open a terminal in the folder created above and run the following commands:
-   - Run `git clone https://github.com/airavata-courses/epsilon.git docker`
+   - Run `git clone https://github.com/airavata-courses/weatherwisenet.git docker`
    - Run `cd docker`
    - Run `git checkout homework1-release-docker-comp`
 
